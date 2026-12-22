@@ -111,17 +111,17 @@
      ],
    
      timeline: [
-       { date:'2025 – Present', title:'B.Tech Final Year',     org:'Computer Science (AI & ML)',   desc:'Thesis: Heart & Diabetes Disease Prediction using XAI. Achieved 97% accuracy with SHAP and LIME explainability.' },
+       { date:'2022 – 2026', title:'B.Tech CSE (AI & ML) Graduate', org:'KIPM College of Engineering and Technology, Gorakhpur',   desc:'Thesis: Heart & Diabetes Disease Prediction using XAI. Achieved 97% accuracy with SHAP and LIME explainability.' },
        { date:'Sep 2025',       title:'Data Science Intern',   org:'iStudio',                      desc:'Worked on data cleaning, visualization, SQL pipelines and machine learning projects in a professional environment.' },
        { date:'2024',           title:'AI Resume Analyzer',    org:'Personal Project',              desc:'Built a FastAPI service that parses resumes and scores them against job descriptions using Claude API.' },
        { date:'2023',           title:'Multiple ML Projects',  org:'Academic & Self-initiated',     desc:'Built Face Mask Detection, Customer Churn Prediction, COVID-19 Analysis, and more across various domains.' },
-       { date:'2022',           title:'B.Tech Started',        org:'Computer Science (AI & ML)',    desc:'Began B.Tech journey focusing on AI, Machine Learning, Deep Learning and Data Science fundamentals.' },
+       { date:'2022',           title:'B.Tech Started',        org:'KIPM College of Engineering and Technology',    desc:'Began B.Tech journey focusing on AI, Machine Learning, Deep Learning and Data Science fundamentals.' },
      ],
    
      chatResponses: {
        skills:       'Rupesh is skilled in Python (80%), Data Science (80%), C++ (75%), Java (70%), Machine Learning (65%), and more. He also works with TensorFlow, PyTorch, Scikit-learn, Flask, and Power BI!',
        projects:     'Rupesh has built 40+ projects across Machine Learning, Deep Learning, Data Science, Python, Java, and more. His flagship project is a Heart & Diabetes Disease Predictor with 97% accuracy!',
-       experience:   'Rupesh completed a Data Science Internship at iStudio and is currently in his final year of B.Tech CS (AI & ML). He has 6 months of professional experience.',
+       experience:   'Rupesh is a B.Tech CSE (AI & ML) graduate (2026) from KIPM College of Engineering and Technology, Gorakhpur, with Data Science internship experience at iStudio. He is an immediate joiner open to relocation.',
        contact:      "You can reach Rupesh at rupeshdubey1079@gmail.com or connect on LinkedIn. He's open to collaborations, internships, and full-time AI/ML roles!",
        thesis:       'His B.Tech thesis is "Heart and Diabetes Disease Prediction Using Explainable AI (XAI)" — it uses Random Forest, SHAP, and LIME and achieved 97% accuracy for heart disease and 90% for diabetes!',
        certificates: 'Rupesh holds 6+ certificates including ML Specialization (Coursera), Data Science Internship (iStudio), Generative AI (LinkedIn), Python (DigiSaksham), Excel, and AI Entrepreneurship (Skill India).',
@@ -662,7 +662,7 @@
        if (/thesis|research|paper|heart|diabetes|xai|disease|accuracy/.test(q)) return DATA.chatResponses.thesis;
        if (/certif|course|award|achieve|linkedin|coursera/.test(q))           return DATA.chatResponses.certificates;
        if (/who|about|rupesh|yourself|introduce/.test(q))
-         return "Rupesh Dubey is a 20-year-old B.Tech CS (AI & ML) student who loves building intelligent systems. He's passionate about Python, deep learning, and making data do cool things! 🚀";
+         return "Rupesh Dubey is a B.Tech CSE (AI & ML) graduate (2026) and AI/ML engineer who loves building intelligent systems. He is an immediate joiner open to relocation. He's passionate about Python, deep learning, and making data do cool things! 🚀";
        if (/hello|hi|hey|sup|namaste/.test(q))
          return "Hey there! 👋 I'm Rupesh's AI assistant. Ask me anything about his skills, projects, certifications, or how to get in touch!";
        return DATA.chatResponses.default;
